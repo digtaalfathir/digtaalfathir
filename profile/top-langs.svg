@@ -208,7 +208,7 @@
           data-testid="lang-progress"
           x="245.8"
           y="0"
-          width="14.21"
+          width="14.2"
           height="8"
           fill="#427819"
         />
@@ -219,7 +219,7 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 35.64%
+        C++ 35.63%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
